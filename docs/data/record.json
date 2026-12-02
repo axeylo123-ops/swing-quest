@@ -1,39 +1,39 @@
 {
- "generated_at": "2026-12-01T11:29:50+00:00",
+ "generated_at": "2026-12-02T10:13:24+00:00",
  "started": "2026-10-16",
  "summary": {
-  "n": 10,
-  "n_trades": 9,
+  "n": 11,
+  "n_trades": 10,
   "enough_data": false,
   "label": "not enough data",
-  "avg_ret_5": 0.01124,
-  "avg_ret_10": -0.01017,
-  "avg_ret_15": -0.02663,
-  "avg_excess_15": 0.00566,
-  "beat_spy_rate": 0.5,
-  "win_rate": 0.2222,
-  "avg_trade_return": -0.01084,
-  "avg_r": 0.21656,
-  "target_first": 0.2222,
-  "stop_first": 0.6667,
-  "time_exit": 0.1111
+  "avg_ret_5": 0.00087,
+  "avg_ret_10": -0.02649,
+  "avg_ret_15": -0.03415,
+  "avg_excess_15": -0.00266,
+  "beat_spy_rate": 0.4545,
+  "win_rate": 0.2,
+  "avg_trade_return": -0.02003,
+  "avg_r": 0.0949,
+  "target_first": 0.2,
+  "stop_first": 0.7,
+  "time_exit": 0.1
  },
  "watch_summary": {
-  "n": 48,
-  "n_trades": 41,
+  "n": 51,
+  "n_trades": 44,
   "enough_data": true,
   "label": null,
-  "avg_ret_5": -0.0249,
-  "avg_ret_10": -0.03959,
-  "avg_ret_15": -0.04021,
-  "avg_excess_15": -0.00294,
-  "beat_spy_rate": 0.4565,
-  "win_rate": 0.1463,
-  "avg_trade_return": -0.04132,
-  "avg_r": -0.54661,
+  "avg_ret_5": -0.02194,
+  "avg_ret_10": -0.03834,
+  "avg_ret_15": -0.03641,
+  "avg_excess_15": -0.00054,
+  "beat_spy_rate": 0.4694,
+  "win_rate": 0.1818,
+  "avg_trade_return": -0.03918,
+  "avg_r": -0.50245,
   "target_first": 0.0,
-  "stop_first": 0.7073,
-  "time_exit": 0.2927
+  "stop_first": 0.6818,
+  "time_exit": 0.3182
  },
  "high_summary": {
   "n": 4,
@@ -57,10 +57,10 @@
    "ticker": "FLOC",
    "kind": "top",
    "signal_date": "2026-11-30",
-   "entry_date": null,
-   "entry": null,
+   "entry_date": "2026-12-01",
+   "entry": 21.84,
    "conviction": 77.0,
-   "return_now": null,
+   "return_now": -0.01282,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -72,7 +72,7 @@
    "entry_date": "2026-11-30",
    "entry": 73.1,
    "conviction": 75.2,
-   "return_now": 0.02038,
+   "return_now": 0.03146,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -84,7 +84,7 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.00769,
+   "return_now": 0.03154,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +96,7 @@
    "entry_date": "2026-11-30",
    "entry": 35.35,
    "conviction": 67.1,
-   "return_now": 0.0133,
+   "return_now": -0.05092,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +108,7 @@
    "entry_date": "2026-11-18",
    "entry": 18.84,
    "conviction": 72.6,
-   "return_now": 0.01008,
+   "return_now": 0.01115,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,10 +120,10 @@
    "entry_date": "2026-11-10",
    "entry": 27.61,
    "conviction": 67.2,
-   "return_now": 0.10612,
+   "return_now": 0.09924,
    "exit_reason": "open",
    "trade_return": null,
-   "excess_15": null
+   "excess_15": 0.11113
   },
   {
    "ticker": "FLOC",
@@ -132,7 +132,7 @@
    "entry_date": "2026-11-09",
    "entry": 20.1238,
    "conviction": 70.6,
-   "return_now": 0.07584,
+   "return_now": 0.07137,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.08801
@@ -156,7 +156,7 @@
    "entry_date": "2026-10-28",
    "entry": 12.92,
    "conviction": 59.5,
-   "return_now": 0.01393,
+   "return_now": 0.03793,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": -0.00132
@@ -168,7 +168,7 @@
    "entry_date": "2026-10-23",
    "entry": 83.5516,
    "conviction": 63.4,
-   "return_now": 0.14696,
+   "return_now": 0.13487,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.12794
@@ -180,7 +180,7 @@
    "entry_date": "2026-10-22",
    "entry": 8.14,
    "conviction": 57.0,
-   "return_now": 0.28133,
+   "return_now": 0.27027,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.29234
@@ -194,10 +194,10 @@
    "entry_date": "2026-11-11",
    "entry": 7.59,
    "conviction": 71.3,
-   "return_now": -0.10277,
+   "return_now": -0.10935,
    "exit_reason": "stop",
    "trade_return": -0.10277,
-   "excess_15": null
+   "excess_15": -0.0859
   },
   {
    "ticker": "OMCL",
@@ -386,7 +386,7 @@
    "entry_date": "2026-11-27",
    "entry": 104.79,
    "conviction": 74.4,
-   "return_now": -0.00382,
+   "return_now": 0.01346,
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": null
@@ -398,7 +398,7 @@
    "entry_date": "2026-11-13",
    "entry": 83.7682,
    "conviction": 53.8,
-   "return_now": -0.04677,
+   "return_now": -0.01932,
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": null
@@ -410,7 +410,7 @@
    "entry_date": "2026-11-16",
    "entry": 18.37,
    "conviction": 54.2,
-   "return_now": -0.11323,
+   "return_now": -0.10289,
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": null
@@ -422,11 +422,11 @@
    "entry_date": "2026-11-23",
    "entry": 19.24,
    "conviction": 53.2,
-   "return_now": 0.05509,
+   "return_now": 0.10915,
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": null
   }
  ],
- "logged": 100
+ "logged": 102
 }
