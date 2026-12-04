@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:04:40+00:00",
+ "generated_at": "2026-12-04T11:32:35+00:00",
  "started": "2026-10-16",
  "summary": {
   "n": 11,
@@ -54,24 +54,24 @@
  },
  "open": [
   {
-   "ticker": "EQPT",
-   "kind": "high",
-   "signal_date": "2026-12-03",
-   "entry_date": null,
-   "entry": null,
-   "conviction": 53.5,
-   "return_now": null,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": null
-  },
-  {
    "ticker": "ANGX",
    "kind": "high",
    "signal_date": "2026-12-03",
    "entry_date": null,
    "entry": null,
    "conviction": 54.9,
+   "return_now": null,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
+   "ticker": "EQPT",
+   "kind": "high",
+   "signal_date": "2026-12-03",
+   "entry_date": null,
+   "entry": null,
+   "conviction": 53.5,
    "return_now": null,
    "exit_reason": "open",
    "trade_return": null,
