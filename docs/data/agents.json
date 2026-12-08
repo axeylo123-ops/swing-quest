@@ -1,17 +1,17 @@
 {
- "started": "2026-12-08T07:49:38+00:00",
- "finished": "2026-12-08T08:09:19+00:00",
- "as_of": "2026-12-07",
+ "started": "2026-12-08T22:51:49+00:00",
+ "finished": "2026-12-08T23:09:38+00:00",
+ "as_of": "2026-12-08",
  "mode": "live",
  "agents": [
   {
    "id": "scout",
    "name": "Scout",
    "job": "Reads SEC insider filings and builds the stock list",
-   "stat": "2,240 insider buys in 60 days",
+   "stat": "2,293 insider buys in 60 days",
    "lines": [
-    "864 companies with insider buying",
-    "2,395 stocks to scan (2,176 US, 219 Canada)"
+    "880 companies with insider buying",
+    "2,406 stocks to scan (2,187 US, 219 Canada)"
    ],
    "status": "done",
    "secs": 0.2
@@ -20,37 +20,37 @@
    "id": "feed",
    "name": "Feed",
    "job": "Downloads prices and company fundamentals",
-   "stat": "2,389 price histories",
+   "stat": "2,398 price histories",
    "lines": [
-    "349 company profiles refreshed",
-    "2,667 company profiles on file"
+    "27 company profiles refreshed",
+    "2,678 company profiles on file"
    ],
    "status": "done",
-   "secs": 1163.1
+   "secs": 1048.7
   },
   {
    "id": "insider",
    "name": "Insider analyst",
    "job": "Separates real conviction buys from plans and noise",
-   "stat": "799 stocks with genuine insider buying",
+   "stat": "816 stocks with genuine insider buying",
    "lines": [
-    "282 buys thrown out (10b5-1 plans, company plans, odd prices)",
+    "283 buys thrown out (10b5-1 plans, company plans, odd prices)",
     "strongest: PED (insider score 100)"
    ],
    "status": "done",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "16 estimate sets refreshed",
+   "stat": "11 estimate sets refreshed",
    "lines": [
-    "1,076 companies where analysts are raising estimates",
-    "2,364 companies with analyst coverage"
+    "1,083 companies where analysts are raising estimates",
+    "2,375 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 9.7
+   "secs": 7.1
   },
   {
    "id": "ranker",
@@ -62,15 +62,15 @@
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 7.8
+   "secs": 13.3
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "811 avoided \u00b7 374 limited upside",
+   "stat": "803 avoided \u00b7 385 limited upside",
    "lines": [
-    "276 on hold until the chart turns up or earnings pass",
+    "286 on hold until the chart turns up or earnings pass",
     "5 ran up too fast (don't chase)",
     "0 report earnings inside the trade window"
    ],
@@ -81,10 +81,10 @@
    "id": "planner",
    "name": "Planner",
    "job": "Builds entry, stop, target and exit date for each idea",
-   "stat": "3 top ideas \u00b7 2 high-upside",
+   "stat": "3 top ideas \u00b7 3 high-upside",
    "lines": [
-    "top: RELY, FLOC, BTO.TO",
-    "high-upside waiting: PAM, CRC, HLNE",
+    "top: RELY, FLOC, RUS.TO",
+    "high-upside waiting: Q, PAM, OTF",
     "12 on the watchlist"
    ],
    "status": "done",
@@ -94,11 +94,11 @@
    "id": "keeper",
    "name": "Record keeper",
    "job": "Logs every idea and grades it against its own plan",
-   "stat": "1 new ideas logged \u00b7 14 running",
+   "stat": "2 new ideas logged \u00b7 15 running",
    "lines": [
-    "115 ideas tracked since 2026-10-16",
+    "117 ideas tracked since 2026-10-16",
     "11 finished top ideas graded (fewer than 30: too early to judge)",
-    "price feed for paper trades: 110 stocks, 37 system picks"
+    "price feed for paper trades: 111 stocks, 38 system picks"
    ],
    "status": "done",
    "secs": null
