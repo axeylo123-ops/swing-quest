@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T11:02:29+00:00",
+ "generated_at": "2026-12-11T05:25:45+00:00",
  "started": "2026-10-16",
  "summary": {
   "n": 12,
@@ -54,13 +54,25 @@
  },
  "open": [
   {
+   "ticker": "KRMN",
+   "kind": "high",
+   "signal_date": "2026-12-10",
+   "entry_date": null,
+   "entry": null,
+   "conviction": 46.2,
+   "return_now": null,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
    "ticker": "SUPN",
    "kind": "high",
    "signal_date": "2026-12-09",
-   "entry_date": null,
-   "entry": null,
+   "entry_date": "2026-12-10",
+   "entry": 30.48,
    "conviction": 68.0,
-   "return_now": null,
+   "return_now": -0.04265,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -72,7 +84,7 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.05246,
+   "return_now": 0.06083,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -84,7 +96,7 @@
    "entry_date": "2026-12-07",
    "entry": 12.25,
    "conviction": 60.5,
-   "return_now": -0.03918,
+   "return_now": -0.09633,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +108,7 @@
    "entry_date": "2026-12-04",
    "entry": 4.5,
    "conviction": 54.9,
-   "return_now": 0.03111,
+   "return_now": -0.02667,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +120,7 @@
    "entry_date": "2026-12-04",
    "entry": 17.61,
    "conviction": 53.5,
-   "return_now": 0.01817,
+   "return_now": -0.0778,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,7 +132,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": 0.03372,
+   "return_now": 0.02118,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,7 +144,7 @@
    "entry_date": "2026-12-03",
    "entry": 23.255,
    "conviction": 79.2,
-   "return_now": 0.05569,
+   "return_now": 0.04494,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -144,7 +156,7 @@
    "entry_date": "2026-12-01",
    "entry": 21.84,
    "conviction": 77.0,
-   "return_now": 0.03297,
+   "return_now": -0.0174,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -156,7 +168,7 @@
    "entry_date": "2026-11-30",
    "entry": 73.1,
    "conviction": 75.2,
-   "return_now": -0.00246,
+   "return_now": -0.02134,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -168,19 +180,7 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.05538,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": null
-  },
-  {
-   "ticker": "OMCL",
-   "kind": "high",
-   "signal_date": "2026-11-27",
-   "entry_date": "2026-11-30",
-   "entry": 35.35,
-   "conviction": 67.1,
-   "return_now": -0.05856,
+   "return_now": 0.05923,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -192,7 +192,7 @@
    "entry_date": "2026-11-27",
    "entry": 99.977,
    "conviction": 74.4,
-   "return_now": 0.04794,
+   "return_now": 0.04764,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -204,7 +204,7 @@
    "entry_date": "2026-11-10",
    "entry": 27.61,
    "conviction": 67.2,
-   "return_now": 0.11988,
+   "return_now": 0.05686,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.11113
@@ -216,7 +216,7 @@
    "entry_date": "2026-11-09",
    "entry": 20.1238,
    "conviction": 70.6,
-   "return_now": 0.12106,
+   "return_now": 0.0664,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.08801
@@ -235,6 +235,18 @@
   }
  ],
  "closed": [
+  {
+   "ticker": "OMCL",
+   "kind": "high",
+   "signal_date": "2026-11-27",
+   "entry_date": "2026-11-30",
+   "entry": 35.35,
+   "conviction": 67.1,
+   "return_now": -0.11089,
+   "exit_reason": "stop",
+   "trade_return": -0.1075,
+   "excess_15": null
+  },
   {
    "ticker": "QNST",
    "kind": "top",
@@ -506,7 +518,7 @@
    "entry_date": "2026-11-23",
    "entry": 19.24,
    "conviction": 53.2,
-   "return_now": 0.05198,
+   "return_now": -0.04106,
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": null
@@ -518,11 +530,11 @@
    "entry_date": "2026-12-07",
    "entry": 27.48,
    "conviction": 49.7,
-   "return_now": -0.06186,
+   "return_now": -0.13719,
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": null
   }
  ],
- "logged": 120
+ "logged": 121
 }
