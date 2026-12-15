@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-15",
 "stocks": [
 {
 "ticker": "A",
@@ -347,13 +347,6 @@
 {
 "ticker": "AEP",
 "name": "American Electric Power",
-"sector": "Utilities",
-"index": "S&P 500",
-"country": "US"
-},
-{
-"ticker": "AES",
-"name": "AES Corporation",
 "sector": "Utilities",
 "index": "S&P 500",
 "country": "US"
@@ -997,7 +990,7 @@
 },
 {
 "ticker": "ASH",
-"name": "Ashland Global",
+"name": "Ashland Inc.[2]",
 "sector": "Materials",
 "index": "S&P 400",
 "country": "US"
@@ -1214,7 +1207,7 @@
 },
 {
 "ticker": "AYI",
-"name": "Acuity Brands",
+"name": "Acuity Inc.[3]",
 "sector": "Industrials",
 "index": "S&P 400",
 "country": "US"
@@ -1580,13 +1573,6 @@
 "ticker": "BL",
 "name": "BlackLine Systems, Inc.",
 "sector": "Information Technology",
-"index": "S&P 600",
-"country": "US"
-},
-{
-"ticker": "BLFS",
-"name": "BioLife Solutions, Inc.",
-"sector": "Health Care",
 "index": "S&P 600",
 "country": "US"
 },
@@ -3034,14 +3020,7 @@
 },
 {
 "ticker": "CWEN",
-"name": "Clearway Energy, Inc. (Class C)",
-"sector": "Utilities",
-"index": "S&P 600",
-"country": "US"
-},
-{
-"ticker": "CWEN-A",
-"name": "Clearway Energy, Inc. (Class A)",
+"name": "Clearway Energy, Inc.",
 "sector": "Utilities",
 "index": "S&P 600",
 "country": "US"
@@ -4527,6 +4506,13 @@
 "ticker": "FRPT",
 "name": "Freshpet",
 "sector": "Consumer Staples",
+"index": "S&P 600",
+"country": "US"
+},
+{
+"ticker": "FRSH",
+"name": "Freshworks",
+"sector": "Information Technology",
 "index": "S&P 600",
 "country": "US"
 },
@@ -6400,13 +6386,6 @@
 "country": "US"
 },
 {
-"ticker": "LEG",
-"name": "Leggett & Platt",
-"sector": "Consumer Discretionary",
-"index": "S&P 600",
-"country": "US"
-},
-{
 "ticker": "LEN",
 "name": "Lennar",
 "sector": "Consumer Discretionary",
@@ -7059,7 +7038,7 @@
 },
 {
 "ticker": "MKSI",
-"name": "MKS Instruments",
+"name": "MKS Inc.[18]",
 "sector": "Information Technology",
 "index": "S&P 400",
 "country": "US"
@@ -8031,6 +8010,13 @@
 "country": "US"
 },
 {
+"ticker": "OLN",
+"name": "Olin Corporation",
+"sector": "Materials",
+"index": "S&P 600",
+"country": "US"
+},
+{
 "ticker": "OMC",
 "name": "Omnicom Group",
 "sector": "Communication Services",
@@ -8251,7 +8237,7 @@
 "ticker": "PAYC",
 "name": "Paycom",
 "sector": "Industrials",
-"index": "S&P 600",
+"index": "S&P 400",
 "country": "US"
 },
 {
@@ -8969,13 +8955,6 @@
 "country": "US"
 },
 {
-"ticker": "QRVO",
-"name": "Qorvo",
-"sector": "Information Technology",
-"index": "S&P 600",
-"country": "US"
-},
-{
 "ticker": "QSR.TO",
 "name": "Restaurant Brands International Inc.",
 "sector": "Consumer Discretionary",
@@ -9193,6 +9172,13 @@
 "country": "US"
 },
 {
+"ticker": "RIG",
+"name": "Transocean",
+"sector": "Energy",
+"index": "S&P 400",
+"country": "US"
+},
+{
 "ticker": "RITM",
 "name": "Rithm Capital",
 "sector": "Financials",
@@ -9202,6 +9188,13 @@
 {
 "ticker": "RJF",
 "name": "Raymond James Financial",
+"sector": "Financials",
+"index": "S&P 500",
+"country": "US"
+},
+{
+"ticker": "RKT",
+"name": "Rocket Companies",
 "sector": "Financials",
 "index": "S&P 500",
 "country": "US"
@@ -9383,7 +9376,14 @@
 },
 {
 "ticker": "RUSHA",
-"name": "Rush Enterprises",
+"name": "Rush Enterprises (Class A)",
+"sector": "Industrials",
+"index": "S&P 600",
+"country": "US"
+},
+{
+"ticker": "RUSHB",
+"name": "Rush Enterprises (Class B)",
 "sector": "Industrials",
 "index": "S&P 600",
 "country": "US"
@@ -9889,7 +9889,7 @@
 "ticker": "SN",
 "name": "SharkNinja",
 "sector": "Consumer Discretionary",
-"index": "S&P 400",
+"index": "S&P 500",
 "country": "US"
 },
 {
@@ -10313,13 +10313,6 @@
 "country": "US"
 },
 {
-"ticker": "TCBI",
-"name": "Texas Capital Bancshares",
-"sector": "Financials",
-"index": "S&P 400",
-"country": "US"
-},
-{
 "ticker": "TCL-A.TO",
 "name": "Transcontinental Inc.",
 "sector": "Consumer Discretionary",
@@ -10369,13 +10362,6 @@
 "country": "US"
 },
 {
-"ticker": "TECH",
-"name": "Bio-Techne",
-"sector": "Health Care",
-"index": "S&P 500",
-"country": "US"
-},
-{
 "ticker": "TECK-B.TO",
 "name": "Teck Resources Limited",
 "sector": "Materials",
@@ -10387,6 +10373,13 @@
 "name": "TE Connectivity",
 "sector": "Information Technology",
 "index": "S&P 500",
+"country": "US"
+},
+{
+"ticker": "TENB",
+"name": "Tenable, Inc.",
+"sector": "Information Technology",
+"index": "S&P 600",
 "country": "US"
 },
 {
@@ -10817,6 +10810,13 @@
 "country": "US"
 },
 {
+"ticker": "TXCP",
+"name": "Texas Capital Bancshares[35]",
+"sector": "Financials",
+"index": "S&P 400",
+"country": "US"
+},
+{
 "ticker": "TXG.TO",
 "name": "Torex Gold Resources Inc.",
 "sector": "Materials",
@@ -11129,13 +11129,6 @@
 "name": "Marriott Vacations Worldwide",
 "sector": "Consumer Discretionary",
 "index": "S&P 600",
-"country": "US"
-},
-{
-"ticker": "VAL",
-"name": "Valaris",
-"sector": "Energy",
-"index": "S&P 400",
 "country": "US"
 },
 {
@@ -11668,6 +11661,13 @@
 "name": "Wingstop",
 "sector": "Consumer Discretionary",
 "index": "S&P 400",
+"country": "US"
+},
+{
+"ticker": "WK",
+"name": "Workiva",
+"sector": "Information Technology",
+"index": "S&P 600",
 "country": "US"
 },
 {

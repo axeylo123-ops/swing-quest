@@ -1,41 +1,41 @@
 {
- "started": "2026-12-12T11:55:46+00:00",
- "finished": "2026-12-12T12:12:30+00:00",
- "as_of": "2026-12-11",
+ "started": "2026-12-15T09:13:15+00:00",
+ "finished": "2026-12-15T09:29:06+00:00",
+ "as_of": "2026-12-14",
  "mode": "live",
  "agents": [
   {
    "id": "scout",
    "name": "Scout",
    "job": "Reads SEC insider filings and builds the stock list",
-   "stat": "2,542 insider buys in 60 days",
+   "stat": "2,549 insider buys in 60 days",
    "lines": [
-    "928 companies with insider buying",
-    "2,435 stocks to scan (2,216 US, 219 Canada)"
+    "934 companies with insider buying",
+    "2,436 stocks to scan (2,217 US, 219 Canada)"
    ],
    "status": "done",
-   "secs": 0.3
+   "secs": 1.0
   },
   {
    "id": "feed",
    "name": "Feed",
    "job": "Downloads prices and company fundamentals",
-   "stat": "2,428 price histories",
+   "stat": "2,432 price histories",
    "lines": [
-    "0 company profiles refreshed",
-    "2,708 company profiles on file"
+    "350 company profiles refreshed",
+    "2,738 company profiles on file"
    ],
    "status": "done",
-   "secs": 996.7
+   "secs": 716.4
   },
   {
    "id": "insider",
    "name": "Insider analyst",
    "job": "Separates real conviction buys from plans and noise",
-   "stat": "867 stocks with genuine insider buying",
+   "stat": "877 stocks with genuine insider buying",
    "lines": [
-    "330 buys thrown out (10b5-1 plans, company plans, odd prices)",
-    "strongest: PED (insider score 100)"
+    "314 buys thrown out (10b5-1 plans, company plans, odd prices)",
+    "strongest: RAPP (insider score 100)"
    ],
    "status": "done",
    "secs": 0.1
@@ -44,34 +44,34 @@
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "0 estimate sets refreshed",
+   "stat": "334 estimate sets refreshed",
    "lines": [
-    "1,103 companies where analysts are raising estimates",
-    "2,396 companies with analyst coverage"
+    "1,110 companies where analysts are raising estimates",
+    "2,419 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 0.1
+   "secs": 219.3
   },
   {
    "id": "ranker",
    "name": "Ranker",
    "job": "Scores every stock on six pillars into one Conviction",
-   "stat": "1,782 stocks ranked",
+   "stat": "1,792 stocks ranked",
    "lines": [
-    "#1 RELY at conviction 77",
+    "#1 FLOC at conviction 75",
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 7.3
+   "secs": 14.5
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "807 avoided \u00b7 324 limited upside",
+   "stat": "817 avoided \u00b7 294 limited upside",
    "lines": [
-    "387 on hold until the chart turns up or earnings pass",
-    "3 ran up too fast (don't chase)",
+    "408 on hold until the chart turns up or earnings pass",
+    "2 ran up too fast (don't chase)",
     "0 report earnings inside the trade window"
    ],
    "status": "done",
@@ -81,10 +81,10 @@
    "id": "planner",
    "name": "Planner",
    "job": "Builds entry, stop, target and exit date for each idea",
-   "stat": "3 top ideas \u00b7 1 high-upside",
+   "stat": "3 top ideas \u00b7 3 high-upside",
    "lines": [
-    "top: RELY, INSW, BTO.TO",
-    "high-upside waiting: SNX, MGY, PAM",
+    "top: INSW, RUS.TO, ARLO",
+    "high-upside waiting: SNX, MTDR, PAM",
     "12 on the watchlist"
    ],
    "status": "done",
@@ -94,11 +94,11 @@
    "id": "keeper",
    "name": "Record keeper",
    "job": "Logs every idea and grades it against its own plan",
-   "stat": "0 new ideas logged \u00b7 13 running",
+   "stat": "2 new ideas logged \u00b7 10 running",
    "lines": [
-    "121 ideas tracked since 2026-10-16",
+    "123 ideas tracked since 2026-10-16",
     "12 finished top ideas graded (fewer than 30: too early to judge)",
-    "price feed for paper trades: 112 stocks, 40 system picks"
+    "price feed for paper trades: 113 stocks, 40 system picks"
    ],
    "status": "done",
    "secs": null
