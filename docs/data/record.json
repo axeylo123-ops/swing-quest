@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:03:05+00:00",
+ "generated_at": "2026-12-16T20:45:45+00:00",
  "started": "2026-10-16",
  "summary": {
   "n": 12,
@@ -54,13 +54,37 @@
  },
  "open": [
   {
+   "ticker": "VIAV",
+   "kind": "high",
+   "signal_date": "2026-12-16",
+   "entry_date": null,
+   "entry": null,
+   "conviction": 53.9,
+   "return_now": null,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
+   "ticker": "AGX",
+   "kind": "high",
+   "signal_date": "2026-12-16",
+   "entry_date": null,
+   "entry": null,
+   "conviction": 48.9,
+   "return_now": null,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
    "ticker": "KRMN",
    "kind": "high",
    "signal_date": "2026-12-10",
    "entry_date": "2026-12-11",
    "entry": 35.81,
    "conviction": 46.2,
-   "return_now": -0.00168,
+   "return_now": -0.02653,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -72,19 +96,7 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.0625,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": null
-  },
-  {
-   "ticker": "ANGX",
-   "kind": "high",
-   "signal_date": "2026-12-03",
-   "entry_date": "2026-12-04",
-   "entry": 4.5,
-   "conviction": 54.9,
-   "return_now": 0.03333,
+   "return_now": 0.04994,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +108,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": 0.01683,
+   "return_now": 0.02506,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +120,7 @@
    "entry_date": "2026-12-03",
    "entry": 23.255,
    "conviction": 79.2,
-   "return_now": 0.08923,
+   "return_now": 0.05666,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,7 +132,7 @@
    "entry_date": "2026-12-01",
    "entry": 21.84,
    "conviction": 77.0,
-   "return_now": -0.05037,
+   "return_now": -0.03205,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,7 +144,7 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.08923,
+   "return_now": 0.05885,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -144,7 +156,7 @@
    "entry_date": "2026-11-10",
    "entry": 27.61,
    "conviction": 67.2,
-   "return_now": 0.06012,
+   "return_now": 0.08837,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.11113
@@ -156,7 +168,7 @@
    "entry_date": "2026-11-09",
    "entry": 20.1238,
    "conviction": 70.6,
-   "return_now": 0.03062,
+   "return_now": 0.0505,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.08801
@@ -176,13 +188,25 @@
  ],
  "closed": [
   {
+   "ticker": "ANGX",
+   "kind": "high",
+   "signal_date": "2026-12-03",
+   "entry_date": "2026-12-04",
+   "entry": 4.5,
+   "conviction": 54.9,
+   "return_now": -0.05889,
+   "exit_reason": "stop",
+   "trade_return": -0.12889,
+   "excess_15": null
+  },
+  {
    "ticker": "INSW",
    "kind": "top",
    "signal_date": "2026-11-25",
    "entry_date": "2026-11-27",
    "entry": 99.977,
    "conviction": 74.4,
-   "return_now": -0.07639,
+   "return_now": -0.06408,
    "exit_reason": "stop",
    "trade_return": -0.05068,
    "excess_15": null
@@ -194,7 +218,7 @@
    "entry_date": "2026-11-30",
    "entry": 73.1,
    "conviction": 75.2,
-   "return_now": -0.04747,
+   "return_now": -0.05705,
    "exit_reason": "stop",
    "trade_return": -0.05787,
    "excess_15": null
@@ -206,7 +230,7 @@
    "entry_date": "2026-12-04",
    "entry": 17.61,
    "conviction": 53.5,
-   "return_now": -0.09256,
+   "return_now": -0.05934,
    "exit_reason": "stop",
    "trade_return": -0.1096,
    "excess_15": null
@@ -218,7 +242,7 @@
    "entry_date": "2026-12-07",
    "entry": 12.25,
    "conviction": 60.5,
-   "return_now": -0.11673,
+   "return_now": -0.10367,
    "exit_reason": "stop",
    "trade_return": -0.11673,
    "excess_15": null
@@ -230,7 +254,7 @@
    "entry_date": "2026-12-10",
    "entry": 30.48,
    "conviction": 68.0,
-   "return_now": -0.0397,
+   "return_now": -0.01411,
    "exit_reason": "stop",
    "trade_return": -0.06365,
    "excess_15": null
@@ -242,7 +266,7 @@
    "entry_date": "2026-11-30",
    "entry": 35.35,
    "conviction": 67.1,
-   "return_now": -0.05233,
+   "return_now": -0.08685,
    "exit_reason": "stop",
    "trade_return": -0.1075,
    "excess_15": null
@@ -522,19 +546,7 @@
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": -0.01536
-  },
-  {
-   "ticker": "FIGR",
-   "kind": "high",
-   "signal_date": "2026-12-04",
-   "entry_date": "2026-12-07",
-   "entry": 27.48,
-   "conviction": 49.7,
-   "return_now": -0.02729,
-   "exit_reason": "skipped",
-   "trade_return": null,
-   "excess_15": null
   }
  ],
- "logged": 123
+ "logged": 127
 }
