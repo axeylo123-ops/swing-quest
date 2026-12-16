@@ -1,6 +1,6 @@
 {
- "started": "2026-12-16T05:27:08+00:00",
- "finished": "2026-12-16T05:38:06+00:00",
+ "started": "2026-12-16T09:55:39+00:00",
+ "finished": "2026-12-16T10:03:04+00:00",
  "as_of": "2026-12-14",
  "mode": "live",
  "agents": [
@@ -22,11 +22,11 @@
    "job": "Downloads prices and company fundamentals",
    "stat": "2,454 price histories",
    "lines": [
-    "92 company profiles refreshed",
+    "0 company profiles refreshed",
     "2,761 company profiles on file"
    ],
    "status": "done",
-   "secs": 440.7
+   "secs": 405.9
   },
   {
    "id": "insider",
@@ -38,19 +38,19 @@
     "strongest: RAPP (insider score 100)"
    ],
    "status": "done",
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "350 estimate sets refreshed",
+   "stat": "47 estimate sets refreshed",
    "lines": [
-    "1,118 companies where analysts are raising estimates",
+    "1,117 companies where analysts are raising estimates",
     "2,437 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 201.5
+   "secs": 29.2
   },
   {
    "id": "ranker",
@@ -62,13 +62,13 @@
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 14.2
+   "secs": 9.9
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "818 avoided \u00b7 290 limited upside",
+   "stat": "819 avoided \u00b7 289 limited upside",
    "lines": [
     "408 on hold until the chart turns up or earnings pass",
     "2 ran up too fast (don't chase)",
