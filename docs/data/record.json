@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:38:17+00:00",
+ "generated_at": "2026-12-18T01:56:22+00:00",
  "started": "2026-10-16",
  "summary": {
   "n": 13,
@@ -66,13 +66,49 @@
    "excess_15": null
   },
   {
+   "ticker": "INSW",
+   "kind": "top",
+   "signal_date": "2026-12-16",
+   "entry_date": null,
+   "entry": null,
+   "conviction": 75.9,
+   "return_now": null,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
+   "ticker": "AGX",
+   "kind": "high",
+   "signal_date": "2026-12-16",
+   "entry_date": "2026-12-17",
+   "entry": 340.0,
+   "conviction": 48.9,
+   "return_now": -0.03718,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
+   "ticker": "VIAV",
+   "kind": "high",
+   "signal_date": "2026-12-16",
+   "entry_date": "2026-12-17",
+   "entry": 34.98,
+   "conviction": 53.9,
+   "return_now": -0.04889,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
    "ticker": "KRMN",
    "kind": "high",
    "signal_date": "2026-12-10",
    "entry_date": "2026-12-11",
    "entry": 35.81,
    "conviction": 46.2,
-   "return_now": -0.02262,
+   "return_now": -0.04189,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -84,7 +120,7 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.03209,
+   "return_now": 0.02958,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +132,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": 0.04111,
+   "return_now": 0.02639,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +144,7 @@
    "entry_date": "2026-12-03",
    "entry": 23.255,
    "conviction": 79.2,
-   "return_now": 0.0845,
+   "return_now": 0.07246,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,7 +156,7 @@
    "entry_date": "2026-12-01",
    "entry": 21.84,
    "conviction": 77.0,
-   "return_now": -0.01328,
+   "return_now": -0.03342,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,7 +168,7 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.10808,
+   "return_now": 0.06923,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -144,7 +180,7 @@
    "entry_date": "2026-11-10",
    "entry": 27.61,
    "conviction": 67.2,
-   "return_now": 0.08801,
+   "return_now": 0.08982,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.11113
@@ -156,7 +192,7 @@
    "entry_date": "2026-11-09",
    "entry": 20.1238,
    "conviction": 70.6,
-   "return_now": 0.07087,
+   "return_now": 0.04901,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.08801
@@ -182,7 +218,7 @@
    "entry_date": "2026-12-04",
    "entry": 4.5,
    "conviction": 54.9,
-   "return_now": 0.01333,
+   "return_now": -0.07111,
    "exit_reason": "stop",
    "trade_return": -0.12889,
    "excess_15": null
@@ -206,7 +242,7 @@
    "entry_date": "2026-11-30",
    "entry": 73.1,
    "conviction": 75.2,
-   "return_now": -0.04808,
+   "return_now": -0.04186,
    "exit_reason": "stop",
    "trade_return": -0.05787,
    "excess_15": null
@@ -218,7 +254,7 @@
    "entry_date": "2026-12-04",
    "entry": 17.61,
    "conviction": 53.5,
-   "return_now": 0.01249,
+   "return_now": -0.06076,
    "exit_reason": "stop",
    "trade_return": -0.1096,
    "excess_15": null
@@ -230,7 +266,7 @@
    "entry_date": "2026-12-07",
    "entry": 12.25,
    "conviction": 60.5,
-   "return_now": -0.03551,
+   "return_now": -0.10653,
    "exit_reason": "stop",
    "trade_return": -0.11673,
    "excess_15": null
@@ -242,7 +278,7 @@
    "entry_date": "2026-12-10",
    "entry": 30.48,
    "conviction": 68.0,
-   "return_now": -0.01444,
+   "return_now": -0.0128,
    "exit_reason": "stop",
    "trade_return": -0.06365,
    "excess_15": null
@@ -254,7 +290,7 @@
    "entry_date": "2026-11-30",
    "entry": 35.35,
    "conviction": 67.1,
-   "return_now": -0.09081,
+   "return_now": -0.08175,
    "exit_reason": "stop",
    "trade_return": -0.1075,
    "excess_15": null

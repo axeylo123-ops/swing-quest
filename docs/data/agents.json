@@ -1,40 +1,40 @@
 {
- "started": "2026-12-17T17:28:38+00:00",
- "finished": "2026-12-17T17:38:17+00:00",
- "as_of": "2026-12-17",
+ "started": "2026-12-18T01:42:21+00:00",
+ "finished": "2026-12-18T01:56:22+00:00",
+ "as_of": "2026-12-16",
  "mode": "live",
  "agents": [
   {
    "id": "scout",
    "name": "Scout",
    "job": "Reads SEC insider filings and builds the stock list",
-   "stat": "2,766 insider buys in 60 days",
+   "stat": "2,834 insider buys in 60 days",
    "lines": [
-    "988 companies with insider buying",
-    "2,481 stocks to scan (2,262 US, 219 Canada)"
+    "1,010 companies with insider buying",
+    "2,498 stocks to scan (2,279 US, 219 Canada)"
    ],
    "status": "done",
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "feed",
    "name": "Feed",
    "job": "Downloads prices and company fundamentals",
-   "stat": "2,477 price histories",
+   "stat": "2,494 price histories",
    "lines": [
     "350 company profiles refreshed",
-    "2,777 company profiles on file"
+    "2,791 company profiles on file"
    ],
    "status": "done",
-   "secs": 558.9
+   "secs": 609.1
   },
   {
    "id": "insider",
    "name": "Insider analyst",
    "job": "Separates real conviction buys from plans and noise",
-   "stat": "931 stocks with genuine insider buying",
+   "stat": "952 stocks with genuine insider buying",
    "lines": [
-    "328 buys thrown out (10b5-1 plans, company plans, odd prices)",
+    "332 buys thrown out (10b5-1 plans, company plans, odd prices)",
     "strongest: RAPP (insider score 100)"
    ],
    "status": "done",
@@ -44,35 +44,35 @@
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "16 estimate sets refreshed",
+   "stat": "350 estimate sets refreshed",
    "lines": [
-    "1,116 companies where analysts are raising estimates",
-    "2,447 companies with analyst coverage"
+    "1,115 companies where analysts are raising estimates",
+    "2,458 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 11.2
+   "secs": 215.2
   },
   {
    "id": "ranker",
    "name": "Ranker",
    "job": "Scores every stock on six pillars into one Conviction",
-   "stat": "1,793 stocks ranked",
+   "stat": "1,806 stocks ranked",
    "lines": [
-    "#1 FLOC at conviction 78",
+    "#1 INSW at conviction 76",
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 9.0
+   "secs": 15.6
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "800 avoided \u00b7 254 limited upside",
+   "stat": "829 avoided \u00b7 241 limited upside",
    "lines": [
-    "441 on hold until the chart turns up or earnings pass",
-    "5 ran up too fast (don't chase)",
-    "1 report earnings inside the trade window"
+    "463 on hold until the chart turns up or earnings pass",
+    "4 ran up too fast (don't chase)",
+    "0 report earnings inside the trade window"
    ],
    "status": "done",
    "secs": 0.0
@@ -83,8 +83,8 @@
    "job": "Builds entry, stop, target and exit date for each idea",
    "stat": "3 top ideas \u00b7 3 high-upside",
    "lines": [
-    "top: FLOC, RUS.TO, ARLO",
-    "high-upside waiting: MTDR, VYX, FIVE",
+    "top: INSW, ARLO, BTO.TO",
+    "high-upside waiting: PAM, VYX, MTDR",
     "12 on the watchlist"
    ],
    "status": "done",
@@ -94,11 +94,11 @@
    "id": "keeper",
    "name": "Record keeper",
    "job": "Logs every idea and grades it against its own plan",
-   "stat": "2 new ideas logged \u00b7 10 running",
+   "stat": "0 new ideas logged \u00b7 13 running",
    "lines": [
     "130 ideas tracked since 2026-10-16",
     "13 finished top ideas graded (fewer than 30: too early to judge)",
-    "price feed for paper trades: 119 stocks, 43 system picks"
+    "price feed for paper trades: 119 stocks, 44 system picks"
    ],
    "status": "done",
    "secs": null
