@@ -1,102 +1,66 @@
 {
- "generated_at": "2026-12-18T01:56:22+00:00",
+ "generated_at": "2026-12-18T17:22:46+00:00",
  "started": "2026-10-16",
  "summary": {
-  "n": 13,
-  "n_trades": 12,
+  "n": 14,
+  "n_trades": 13,
   "enough_data": false,
   "label": "not enough data",
-  "avg_ret_5": -0.00148,
-  "avg_ret_10": -0.01594,
-  "avg_ret_15": -0.01505,
-  "avg_excess_15": 0.01353,
-  "beat_spy_rate": 0.5385,
-  "win_rate": 0.25,
-  "avg_trade_return": -0.00495,
-  "avg_r": 0.13567,
-  "target_first": 0.1667,
-  "stop_first": 0.6667,
-  "time_exit": 0.1667
+  "avg_ret_5": 0.00088,
+  "avg_ret_10": -0.01819,
+  "avg_ret_15": -0.01631,
+  "avg_excess_15": 0.01062,
+  "beat_spy_rate": 0.5,
+  "win_rate": 0.2308,
+  "avg_trade_return": -0.00902,
+  "avg_r": 0.04831,
+  "target_first": 0.1538,
+  "stop_first": 0.6923,
+  "time_exit": 0.1538
  },
  "watch_summary": {
-  "n": 66,
-  "n_trades": 57,
+  "n": 69,
+  "n_trades": 60,
   "enough_data": true,
   "label": null,
-  "avg_ret_5": -0.01972,
-  "avg_ret_10": -0.03069,
-  "avg_ret_15": -0.02814,
-  "avg_excess_15": 0.00503,
-  "beat_spy_rate": 0.5469,
-  "win_rate": 0.193,
-  "avg_trade_return": -0.03666,
-  "avg_r": -0.43396,
+  "avg_ret_5": -0.0186,
+  "avg_ret_10": -0.03307,
+  "avg_ret_15": -0.02868,
+  "avg_excess_15": 0.00324,
+  "beat_spy_rate": 0.5373,
+  "win_rate": 0.1833,
+  "avg_trade_return": -0.03663,
+  "avg_r": -0.44043,
   "target_first": 0.0,
-  "stop_first": 0.5965,
-  "time_exit": 0.4035
+  "stop_first": 0.5833,
+  "time_exit": 0.4167
  },
  "high_summary": {
-  "n": 10,
-  "n_trades": 7,
+  "n": 11,
+  "n_trades": 8,
   "enough_data": false,
   "label": "not enough data",
-  "avg_ret_5": -0.00725,
-  "avg_ret_10": -0.02354,
-  "avg_ret_15": -0.02627,
-  "avg_excess_15": 0.00069,
-  "beat_spy_rate": 0.3,
-  "win_rate": 0.4286,
-  "avg_trade_return": -0.04108,
-  "avg_r": -0.475,
+  "avg_ret_5": -0.00965,
+  "avg_ret_10": -0.02937,
+  "avg_ret_15": -0.02949,
+  "avg_excess_15": -0.00448,
+  "beat_spy_rate": 0.2727,
+  "win_rate": 0.375,
+  "avg_trade_return": -0.04938,
+  "avg_r": -0.54062,
   "target_first": 0.0,
-  "stop_first": 0.5714,
-  "time_exit": 0.4286
+  "stop_first": 0.625,
+  "time_exit": 0.375
  },
  "open": [
   {
    "ticker": "SEI",
    "kind": "high",
    "signal_date": "2026-12-17",
-   "entry_date": null,
-   "entry": null,
+   "entry_date": "2026-12-18",
+   "entry": 67.76,
    "conviction": 60.2,
-   "return_now": null,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": null
-  },
-  {
-   "ticker": "INSW",
-   "kind": "top",
-   "signal_date": "2026-12-16",
-   "entry_date": null,
-   "entry": null,
-   "conviction": 75.9,
-   "return_now": null,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": null
-  },
-  {
-   "ticker": "AGX",
-   "kind": "high",
-   "signal_date": "2026-12-16",
-   "entry_date": "2026-12-17",
-   "entry": 340.0,
-   "conviction": 48.9,
-   "return_now": -0.03718,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": null
-  },
-  {
-   "ticker": "VIAV",
-   "kind": "high",
-   "signal_date": "2026-12-16",
-   "entry_date": "2026-12-17",
-   "entry": 34.98,
-   "conviction": 53.9,
-   "return_now": -0.04889,
+   "return_now": 0.04863,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +72,7 @@
    "entry_date": "2026-12-11",
    "entry": 35.81,
    "conviction": 46.2,
-   "return_now": -0.04189,
+   "return_now": 0.03798,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,7 +84,7 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.02958,
+   "return_now": 0.05915,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,7 +96,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": 0.02639,
+   "return_now": 0.01036,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -144,7 +108,7 @@
    "entry_date": "2026-12-03",
    "entry": 23.255,
    "conviction": 79.2,
-   "return_now": 0.07246,
+   "return_now": 0.12105,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -156,7 +120,7 @@
    "entry_date": "2026-12-01",
    "entry": 21.84,
    "conviction": 77.0,
-   "return_now": -0.03342,
+   "return_now": 0.02587,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -168,10 +132,10 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.06923,
+   "return_now": 0.14231,
    "exit_reason": "open",
    "trade_return": null,
-   "excess_15": null
+   "excess_15": 0.14776
   },
   {
    "ticker": "SUPN",
@@ -180,7 +144,7 @@
    "entry_date": "2026-11-10",
    "entry": 27.61,
    "conviction": 67.2,
-   "return_now": 0.08982,
+   "return_now": 0.16298,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.11113
@@ -192,7 +156,7 @@
    "entry_date": "2026-11-09",
    "entry": 20.1238,
    "conviction": 70.6,
-   "return_now": 0.04901,
+   "return_now": 0.11336,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.08801
@@ -218,7 +182,7 @@
    "entry_date": "2026-12-04",
    "entry": 4.5,
    "conviction": 54.9,
-   "return_now": -0.07111,
+   "return_now": -0.01444,
    "exit_reason": "stop",
    "trade_return": -0.12889,
    "excess_15": null
@@ -242,10 +206,10 @@
    "entry_date": "2026-11-30",
    "entry": 73.1,
    "conviction": 75.2,
-   "return_now": -0.04186,
+   "return_now": -0.03269,
    "exit_reason": "stop",
    "trade_return": -0.05787,
-   "excess_15": null
+   "excess_15": -0.02725
   },
   {
    "ticker": "EQPT",
@@ -254,7 +218,7 @@
    "entry_date": "2026-12-04",
    "entry": 17.61,
    "conviction": 53.5,
-   "return_now": -0.06076,
+   "return_now": 0.00909,
    "exit_reason": "stop",
    "trade_return": -0.1096,
    "excess_15": null
@@ -266,7 +230,7 @@
    "entry_date": "2026-12-07",
    "entry": 12.25,
    "conviction": 60.5,
-   "return_now": -0.10653,
+   "return_now": -0.04816,
    "exit_reason": "stop",
    "trade_return": -0.11673,
    "excess_15": null
@@ -278,7 +242,7 @@
    "entry_date": "2026-12-10",
    "entry": 30.48,
    "conviction": 68.0,
-   "return_now": -0.0128,
+   "return_now": 0.05348,
    "exit_reason": "stop",
    "trade_return": -0.06365,
    "excess_15": null
@@ -290,10 +254,10 @@
    "entry_date": "2026-11-30",
    "entry": 35.35,
    "conviction": 67.1,
-   "return_now": -0.08175,
+   "return_now": -0.06167,
    "exit_reason": "stop",
    "trade_return": -0.1075,
-   "excess_15": null
+   "excess_15": -0.05622
   },
   {
    "ticker": "QNST",
@@ -536,6 +500,18 @@
    "excess_15": 0.00329
   },
   {
+   "ticker": "INSW",
+   "kind": "top",
+   "signal_date": "2026-12-16",
+   "entry_date": "2026-12-17",
+   "entry": 96.39,
+   "conviction": 75.9,
+   "return_now": 0.05924,
+   "exit_reason": "skipped",
+   "trade_return": null,
+   "excess_15": null
+  },
+  {
    "ticker": "AAON",
    "kind": "high",
    "signal_date": "2026-11-12",
@@ -558,18 +534,6 @@
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": 0.04621
-  },
-  {
-   "ticker": "CMCO",
-   "kind": "high",
-   "signal_date": "2026-11-20",
-   "entry_date": "2026-11-23",
-   "entry": 19.24,
-   "conviction": 53.2,
-   "return_now": -0.05249,
-   "exit_reason": "skipped",
-   "trade_return": null,
-   "excess_15": -0.01536
   }
  ],
  "logged": 130
