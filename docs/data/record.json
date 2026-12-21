@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-18T17:22:46+00:00",
+ "generated_at": "2026-12-21T20:53:32+00:00",
  "started": "2026-10-16",
  "summary": {
-  "n": 14,
-  "n_trades": 13,
+  "n": 15,
+  "n_trades": 14,
   "enough_data": false,
   "label": "not enough data",
-  "avg_ret_5": 0.00088,
-  "avg_ret_10": -0.01819,
-  "avg_ret_15": -0.01631,
-  "avg_excess_15": 0.01062,
-  "beat_spy_rate": 0.5,
-  "win_rate": 0.2308,
-  "avg_trade_return": -0.00902,
-  "avg_r": 0.04831,
-  "target_first": 0.1538,
-  "stop_first": 0.6923,
-  "time_exit": 0.1538
+  "avg_ret_5": 0.00113,
+  "avg_ret_10": -0.02033,
+  "avg_ret_15": -0.01382,
+  "avg_excess_15": 0.01148,
+  "beat_spy_rate": 0.5333,
+  "win_rate": 0.2857,
+  "avg_trade_return": -0.00687,
+  "avg_r": 0.05779,
+  "target_first": 0.1429,
+  "stop_first": 0.6429,
+  "time_exit": 0.2143
  },
  "watch_summary": {
   "n": 69,
@@ -36,21 +36,21 @@
   "time_exit": 0.4167
  },
  "high_summary": {
-  "n": 11,
-  "n_trades": 8,
+  "n": 12,
+  "n_trades": 9,
   "enough_data": false,
   "label": "not enough data",
-  "avg_ret_5": -0.00965,
-  "avg_ret_10": -0.02937,
-  "avg_ret_15": -0.02949,
-  "avg_excess_15": -0.00448,
-  "beat_spy_rate": 0.2727,
-  "win_rate": 0.375,
-  "avg_trade_return": -0.04938,
-  "avg_r": -0.54062,
+  "avg_ret_5": -0.00406,
+  "avg_ret_10": -0.03183,
+  "avg_ret_15": -0.02071,
+  "avg_excess_15": 0.00322,
+  "beat_spy_rate": 0.3333,
+  "win_rate": 0.4444,
+  "avg_trade_return": -0.03188,
+  "avg_r": -0.33867,
   "target_first": 0.0,
-  "stop_first": 0.625,
-  "time_exit": 0.375
+  "stop_first": 0.5556,
+  "time_exit": 0.4444
  },
  "open": [
   {
@@ -60,7 +60,7 @@
    "entry_date": "2026-12-18",
    "entry": 67.76,
    "conviction": 60.2,
-   "return_now": 0.04863,
+   "return_now": 0.05859,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -72,7 +72,7 @@
    "entry_date": "2026-12-11",
    "entry": 35.81,
    "conviction": 46.2,
-   "return_now": 0.03798,
+   "return_now": 0.16532,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -84,7 +84,7 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.05915,
+   "return_now": 0.04046,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +96,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": 0.01036,
+   "return_now": 0.01519,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,19 +108,7 @@
    "entry_date": "2026-12-03",
    "entry": 23.255,
    "conviction": 79.2,
-   "return_now": 0.12105,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": null
-  },
-  {
-   "ticker": "FLOC",
-   "kind": "top",
-   "signal_date": "2026-11-30",
-   "entry_date": "2026-12-01",
-   "entry": 21.84,
-   "conviction": 77.0,
-   "return_now": 0.02587,
+   "return_now": 0.18555,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,10 +120,10 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.14231,
+   "return_now": 0.17308,
    "exit_reason": "open",
    "trade_return": null,
-   "excess_15": 0.14776
+   "excess_15": 0.15821
   },
   {
    "ticker": "SUPN",
@@ -144,22 +132,10 @@
    "entry_date": "2026-11-10",
    "entry": 27.61,
    "conviction": 67.2,
-   "return_now": 0.16298,
+   "return_now": 0.20971,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.11113
-  },
-  {
-   "ticker": "FLOC",
-   "kind": "high",
-   "signal_date": "2026-11-06",
-   "entry_date": "2026-11-09",
-   "entry": 20.1238,
-   "conviction": 70.6,
-   "return_now": 0.11336,
-   "exit_reason": "open",
-   "trade_return": null,
-   "excess_15": 0.08801
   },
   {
    "ticker": "INDV",
@@ -176,13 +152,37 @@
  ],
  "closed": [
   {
+   "ticker": "FLOC",
+   "kind": "top",
+   "signal_date": "2026-11-30",
+   "entry_date": "2026-12-01",
+   "entry": 21.84,
+   "conviction": 77.0,
+   "return_now": 0.02106,
+   "exit_reason": "time",
+   "trade_return": 0.02106,
+   "excess_15": 0.02353
+  },
+  {
+   "ticker": "FLOC",
+   "kind": "high",
+   "signal_date": "2026-11-06",
+   "entry_date": "2026-11-09",
+   "entry": 20.1238,
+   "conviction": 70.6,
+   "return_now": 0.10814,
+   "exit_reason": "time",
+   "trade_return": 0.10814,
+   "excess_15": 0.08801
+  },
+  {
    "ticker": "ANGX",
    "kind": "high",
    "signal_date": "2026-12-03",
    "entry_date": "2026-12-04",
    "entry": 4.5,
    "conviction": 54.9,
-   "return_now": -0.01444,
+   "return_now": 0.17,
    "exit_reason": "stop",
    "trade_return": -0.12889,
    "excess_15": null
@@ -218,7 +218,7 @@
    "entry_date": "2026-12-04",
    "entry": 17.61,
    "conviction": 53.5,
-   "return_now": 0.00909,
+   "return_now": 0.0088,
    "exit_reason": "stop",
    "trade_return": -0.1096,
    "excess_15": null
@@ -230,7 +230,7 @@
    "entry_date": "2026-12-07",
    "entry": 12.25,
    "conviction": 60.5,
-   "return_now": -0.04816,
+   "return_now": -0.06163,
    "exit_reason": "stop",
    "trade_return": -0.11673,
    "excess_15": null
@@ -242,7 +242,7 @@
    "entry_date": "2026-12-10",
    "entry": 30.48,
    "conviction": 68.0,
-   "return_now": 0.05348,
+   "return_now": 0.0958,
    "exit_reason": "stop",
    "trade_return": -0.06365,
    "excess_15": null
@@ -506,35 +506,11 @@
    "entry_date": "2026-12-17",
    "entry": 96.39,
    "conviction": 75.9,
-   "return_now": 0.05924,
+   "return_now": 0.08004,
    "exit_reason": "skipped",
    "trade_return": null,
    "excess_15": null
-  },
-  {
-   "ticker": "AAON",
-   "kind": "high",
-   "signal_date": "2026-11-12",
-   "entry_date": "2026-11-13",
-   "entry": 83.7682,
-   "conviction": 53.8,
-   "return_now": -0.06868,
-   "exit_reason": "skipped",
-   "trade_return": null,
-   "excess_15": -0.0237
-  },
-  {
-   "ticker": "EYE",
-   "kind": "high",
-   "signal_date": "2026-11-13",
-   "entry_date": "2026-11-16",
-   "entry": 18.37,
-   "conviction": 54.2,
-   "return_now": 0.00817,
-   "exit_reason": "skipped",
-   "trade_return": null,
-   "excess_15": 0.04621
   }
  ],
- "logged": 130
+ "logged": 134
 }
