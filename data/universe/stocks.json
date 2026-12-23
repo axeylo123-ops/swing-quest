@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-23",
 "stocks": [
 {
 "ticker": "A",
@@ -107,13 +107,6 @@
 "country": "US"
 },
 {
-"ticker": "ABR",
-"name": "Arbor Realty Trust",
-"sector": "Financials",
-"index": "S&P 600",
-"country": "US"
-},
-{
 "ticker": "ABRA.TO",
 "name": "AbraSilver Resource Corp.",
 "sector": "Materials",
@@ -140,13 +133,6 @@
 "sector": "Industrials",
 "index": "TSX Composite",
 "country": "CA"
-},
-{
-"ticker": "ACA",
-"name": "Arcosa, Inc.",
-"sector": "Industrials",
-"index": "S&P 600",
-"country": "US"
 },
 {
 "ticker": "ACAD",
@@ -1126,6 +1112,13 @@
 "name": "Avient",
 "sector": "Materials",
 "index": "S&P 400",
+"country": "US"
+},
+{
+"ticker": "AVPT",
+"name": "AvePoint",
+"sector": "Information Technology",
+"index": "S&P 600",
 "country": "US"
 },
 {
@@ -5175,6 +5168,13 @@
 "country": "US"
 },
 {
+"ticker": "HHH",
+"name": "Howard Hughes Holdings",
+"sector": "Real Estate",
+"index": "S&P 600",
+"country": "US"
+},
+{
 "ticker": "HIG",
 "name": "Hartford (The)",
 "sector": "Financials",
@@ -5441,6 +5441,13 @@
 "country": "US"
 },
 {
+"ticker": "HURN",
+"name": "Huron Consulting Group",
+"sector": "Industrials",
+"index": "S&P 600",
+"country": "US"
+},
+{
 "ticker": "HWC",
 "name": "Hancock Whitney",
 "sector": "Financials",
@@ -5661,13 +5668,6 @@
 "ticker": "INDB",
 "name": "Independent Bank Corp.",
 "sector": "Financials",
-"index": "S&P 600",
-"country": "US"
-},
-{
-"ticker": "INDV",
-"name": "Indivior",
-"sector": "Health Care",
 "index": "S&P 600",
 "country": "US"
 },
@@ -6554,6 +6554,13 @@
 "country": "US"
 },
 {
+"ticker": "LOAR",
+"name": "Loar Holdings, Inc.",
+"sector": "Industrials",
+"index": "S&P 600",
+"country": "US"
+},
+{
 "ticker": "LOPE",
 "name": "Grand Canyon Education",
 "sector": "Consumer Discretionary",
@@ -6690,13 +6697,6 @@
 "ticker": "LW",
 "name": "Lamb Weston",
 "sector": "Consumer Staples",
-"index": "S&P 600",
-"country": "US"
-},
-{
-"ticker": "LXP",
-"name": "Lexington Realty Trust",
-"sector": "Real Estate",
 "index": "S&P 600",
 "country": "US"
 },
@@ -6995,6 +6995,13 @@
 "country": "US"
 },
 {
+"ticker": "MGRC",
+"name": "McGrath RentCorp",
+"sector": "Industrials",
+"index": "S&P 600",
+"country": "US"
+},
+{
 "ticker": "MGY",
 "name": "Magnolia Oil & Gas, Corp.",
 "sector": "Energy",
@@ -7263,6 +7270,13 @@
 {
 "ticker": "MSGK",
 "name": "MSG Knickerbockers Corp.",
+"sector": "Communication Services",
+"index": "S&P 600",
+"country": "US"
+},
+{
+"ticker": "MSGR",
+"name": "MSG Rangers Corp.",
 "sector": "Communication Services",
 "index": "S&P 600",
 "country": "US"
@@ -8983,13 +8997,6 @@
 "country": "US"
 },
 {
-"ticker": "RAMP",
-"name": "LiveRamp Holdings, Inc.",
-"sector": "Information Technology",
-"index": "S&P 600",
-"country": "US"
-},
-{
 "ticker": "RBA",
 "name": "RB Global",
 "sector": "Industrials",
@@ -10195,7 +10202,7 @@
 },
 {
 "ticker": "SUPN",
-"name": "Supernus, Inc.",
+"name": "Supernus, Inc",
 "sector": "Health Care",
 "index": "S&P 600",
 "country": "US"
