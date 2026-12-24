@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:34:32+00:00",
+ "generated_at": "2026-12-24T03:08:39+00:00",
  "started": "2026-10-16",
  "summary": {
   "n": 15,
@@ -19,21 +19,21 @@
   "time_exit": 0.2143
  },
  "watch_summary": {
-  "n": 71,
-  "n_trades": 62,
+  "n": 75,
+  "n_trades": 65,
   "enough_data": true,
   "label": null,
-  "avg_ret_5": -0.0202,
-  "avg_ret_10": -0.0368,
-  "avg_ret_15": -0.03076,
-  "avg_excess_15": 0.00047,
-  "beat_spy_rate": 0.5217,
-  "win_rate": 0.1774,
-  "avg_trade_return": -0.03875,
-  "avg_r": -0.45611,
+  "avg_ret_5": -0.01839,
+  "avg_ret_10": -0.03456,
+  "avg_ret_15": -0.02523,
+  "avg_excess_15": 0.00416,
+  "beat_spy_rate": 0.5342,
+  "win_rate": 0.2154,
+  "avg_trade_return": -0.03239,
+  "avg_r": -0.37005,
   "target_first": 0.0,
-  "stop_first": 0.5806,
-  "time_exit": 0.4194
+  "stop_first": 0.5538,
+  "time_exit": 0.4462
  },
  "high_summary": {
   "n": 13,
@@ -69,10 +69,10 @@
    "ticker": "NVT",
    "kind": "high",
    "signal_date": "2026-12-21",
-   "entry_date": "2026-12-23",
-   "entry": 117.7,
+   "entry_date": "2026-12-22",
+   "entry": 116.5,
    "conviction": 65.8,
-   "return_now": 0.0164,
+   "return_now": 0.01708,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -84,7 +84,7 @@
    "entry_date": "2026-12-18",
    "entry": 67.76,
    "conviction": 60.2,
-   "return_now": 0.02996,
+   "return_now": 0.02081,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +96,7 @@
    "entry_date": "2026-12-11",
    "entry": 35.81,
    "conviction": 46.2,
-   "return_now": 0.07372,
+   "return_now": 0.07707,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +108,7 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.05608,
+   "return_now": 0.04799,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,7 +120,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": 0.00043,
+   "return_now": 0.00773,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,7 +132,7 @@
    "entry_date": "2026-12-03",
    "entry": 23.255,
    "conviction": 79.2,
-   "return_now": 0.17072,
+   "return_now": 0.13825,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -144,7 +144,7 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.13231,
+   "return_now": 0.14692,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.15821
@@ -206,7 +206,7 @@
    "entry_date": "2026-12-04",
    "entry": 4.5,
    "conviction": 54.9,
-   "return_now": 0.20778,
+   "return_now": 0.2,
    "exit_reason": "stop",
    "trade_return": -0.12889,
    "excess_15": null
@@ -242,7 +242,7 @@
    "entry_date": "2026-12-04",
    "entry": 17.61,
    "conviction": 53.5,
-   "return_now": 0.02598,
+   "return_now": -0.00114,
    "exit_reason": "stop",
    "trade_return": -0.1096,
    "excess_15": null
@@ -254,7 +254,7 @@
    "entry_date": "2026-12-07",
    "entry": 12.25,
    "conviction": 60.5,
-   "return_now": -0.0951,
+   "return_now": -0.08163,
    "exit_reason": "stop",
    "trade_return": -0.11673,
    "excess_15": null
@@ -266,7 +266,7 @@
    "entry_date": "2026-12-10",
    "entry": 30.48,
    "conviction": 68.0,
-   "return_now": 0.09268,
+   "return_now": 0.09613,
    "exit_reason": "stop",
    "trade_return": -0.06365,
    "excess_15": null
@@ -524,5 +524,5 @@
    "excess_15": 0.00329
   }
  ],
- "logged": 138
+ "logged": 139
 }
