@@ -1,7 +1,7 @@
 {
- "started": "2026-12-24T02:53:01+00:00",
- "finished": "2026-12-24T03:08:39+00:00",
- "as_of": "2026-12-22",
+ "started": "2026-12-24T18:05:28+00:00",
+ "finished": "2026-12-24T18:18:02+00:00",
+ "as_of": "2026-12-24",
  "mode": "live",
  "agents": [
   {
@@ -14,7 +14,7 @@
     "2,516 stocks to scan (2,297 US, 219 Canada)"
    ],
    "status": "done",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "feed",
@@ -26,7 +26,7 @@
     "2,830 company profiles on file"
    ],
    "status": "done",
-   "secs": 690.5
+   "secs": 699.1
   },
   {
    "id": "insider",
@@ -44,35 +44,35 @@
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "350 estimate sets refreshed",
+   "stat": "60 estimate sets refreshed",
    "lines": [
     "1,129 companies where analysts are raising estimates",
     "2,490 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 233.3
+   "secs": 40.3
   },
   {
    "id": "ranker",
    "name": "Ranker",
    "job": "Scores every stock on six pillars into one Conviction",
-   "stat": "1,823 stocks ranked",
+   "stat": "1,818 stocks ranked",
    "lines": [
-    "#1 FLOC at conviction 76",
+    "#1 FLOC at conviction 75",
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 13.3
+   "secs": 14.0
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "798 avoided \u00b7 327 limited upside",
+   "stat": "783 avoided \u00b7 362 limited upside",
    "lines": [
-    "348 on hold until the chart turns up or earnings pass",
-    "15 ran up too fast (don't chase)",
-    "1 report earnings inside the trade window"
+    "320 on hold until the chart turns up or earnings pass",
+    "12 ran up too fast (don't chase)",
+    "2 report earnings inside the trade window"
    ],
    "status": "done",
    "secs": 0.0
@@ -84,7 +84,7 @@
    "stat": "3 top ideas \u00b7 3 high-upside",
    "lines": [
     "top: FLOC, BTO.TO, ARLO",
-    "high-upside waiting: PAM, MTDR, RDNT",
+    "high-upside waiting: PAM, RDNT, HLNE",
     "12 on the watchlist"
    ],
    "status": "done",
@@ -94,11 +94,11 @@
    "id": "keeper",
    "name": "Record keeper",
    "job": "Logs every idea and grades it against its own plan",
-   "stat": "1 new ideas logged \u00b7 9 running",
+   "stat": "5 new ideas logged \u00b7 9 running",
    "lines": [
-    "139 ideas tracked since 2026-10-16",
-    "15 finished top ideas graded (fewer than 30: too early to judge)",
-    "price feed for paper trades: 120 stocks, 46 system picks"
+    "144 ideas tracked since 2026-10-16",
+    "16 finished top ideas graded (fewer than 30: too early to judge)",
+    "price feed for paper trades: 122 stocks, 47 system picks"
    ],
    "status": "done",
    "secs": null
