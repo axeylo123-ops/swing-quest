@@ -1,6 +1,6 @@
 {
- "started": "2026-12-24T18:05:28+00:00",
- "finished": "2026-12-24T18:18:02+00:00",
+ "started": "2026-12-25T02:42:15+00:00",
+ "finished": "2026-12-25T02:58:03+00:00",
  "as_of": "2026-12-24",
  "mode": "live",
  "agents": [
@@ -26,7 +26,7 @@
     "2,830 company profiles on file"
    ],
    "status": "done",
-   "secs": 699.1
+   "secs": 697.1
   },
   {
    "id": "insider",
@@ -38,19 +38,19 @@
     "strongest: OIG (insider score 100)"
    ],
    "status": "done",
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "60 estimate sets refreshed",
+   "stat": "350 estimate sets refreshed",
    "lines": [
     "1,129 companies where analysts are raising estimates",
     "2,490 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 40.3
+   "secs": 233.0
   },
   {
    "id": "ranker",
@@ -58,19 +58,19 @@
    "job": "Scores every stock on six pillars into one Conviction",
    "stat": "1,818 stocks ranked",
    "lines": [
-    "#1 FLOC at conviction 75",
+    "#1 FLOC at conviction 76",
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 14.0
+   "secs": 17.4
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "783 avoided \u00b7 362 limited upside",
+   "stat": "787 avoided \u00b7 358 limited upside",
    "lines": [
-    "320 on hold until the chart turns up or earnings pass",
+    "322 on hold until the chart turns up or earnings pass",
     "12 ran up too fast (don't chase)",
     "2 report earnings inside the trade window"
    ],
@@ -94,7 +94,7 @@
    "id": "keeper",
    "name": "Record keeper",
    "job": "Logs every idea and grades it against its own plan",
-   "stat": "5 new ideas logged \u00b7 9 running",
+   "stat": "0 new ideas logged \u00b7 9 running",
    "lines": [
     "144 ideas tracked since 2026-10-16",
     "16 finished top ideas graded (fewer than 30: too early to judge)",
