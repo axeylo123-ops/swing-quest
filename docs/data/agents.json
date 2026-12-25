@@ -1,6 +1,6 @@
 {
- "started": "2026-12-25T02:42:15+00:00",
- "finished": "2026-12-25T02:58:03+00:00",
+ "started": "2026-12-25T18:06:27+00:00",
+ "finished": "2026-12-25T18:17:31+00:00",
  "as_of": "2026-12-24",
  "mode": "live",
  "agents": [
@@ -14,7 +14,7 @@
     "2,516 stocks to scan (2,297 US, 219 Canada)"
    ],
    "status": "done",
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "id": "feed",
@@ -22,19 +22,19 @@
    "job": "Downloads prices and company fundamentals",
    "stat": "2,512 price histories",
    "lines": [
-    "350 company profiles refreshed",
+    "344 company profiles refreshed",
     "2,830 company profiles on file"
    ],
    "status": "done",
-   "secs": 697.1
+   "secs": 646.4
   },
   {
    "id": "insider",
    "name": "Insider analyst",
    "job": "Separates real conviction buys from plans and noise",
-   "stat": "968 stocks with genuine insider buying",
+   "stat": "969 stocks with genuine insider buying",
    "lines": [
-    "347 buys thrown out (10b5-1 plans, company plans, odd prices)",
+    "346 buys thrown out (10b5-1 plans, company plans, odd prices)",
     "strongest: OIG (insider score 100)"
    ],
    "status": "done",
@@ -44,13 +44,13 @@
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "350 estimate sets refreshed",
+   "stat": "15 estimate sets refreshed",
    "lines": [
     "1,129 companies where analysts are raising estimates",
     "2,490 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 233.0
+   "secs": 9.7
   },
   {
    "id": "ranker",
@@ -62,7 +62,7 @@
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 17.4
+   "secs": 7.9
   },
   {
    "id": "risk",
