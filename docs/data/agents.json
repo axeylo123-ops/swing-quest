@@ -1,6 +1,6 @@
 {
- "started": "2026-12-25T18:06:27+00:00",
- "finished": "2026-12-25T18:17:31+00:00",
+ "started": "2026-12-26T02:30:08+00:00",
+ "finished": "2026-12-26T02:42:27+00:00",
  "as_of": "2026-12-24",
  "mode": "live",
  "agents": [
@@ -8,34 +8,34 @@
    "id": "scout",
    "name": "Scout",
    "job": "Reads SEC insider filings and builds the stock list",
-   "stat": "2,920 insider buys in 60 days",
+   "stat": "2,885 insider buys in 60 days",
    "lines": [
-    "1,026 companies with insider buying",
-    "2,516 stocks to scan (2,297 US, 219 Canada)"
+    "1,018 companies with insider buying",
+    "2,510 stocks to scan (2,291 US, 219 Canada)"
    ],
    "status": "done",
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "id": "feed",
    "name": "Feed",
    "job": "Downloads prices and company fundamentals",
-   "stat": "2,512 price histories",
+   "stat": "2,506 price histories",
    "lines": [
-    "344 company profiles refreshed",
+    "0 company profiles refreshed",
     "2,830 company profiles on file"
    ],
    "status": "done",
-   "secs": 646.4
+   "secs": 492.2
   },
   {
    "id": "insider",
    "name": "Insider analyst",
    "job": "Separates real conviction buys from plans and noise",
-   "stat": "969 stocks with genuine insider buying",
+   "stat": "960 stocks with genuine insider buying",
    "lines": [
-    "346 buys thrown out (10b5-1 plans, company plans, odd prices)",
-    "strongest: OIG (insider score 100)"
+    "342 buys thrown out (10b5-1 plans, company plans, odd prices)",
+    "strongest: FLOC (insider score 100)"
    ],
    "status": "done",
    "secs": 0.2
@@ -44,13 +44,13 @@
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "15 estimate sets refreshed",
+   "stat": "350 estimate sets refreshed",
    "lines": [
-    "1,129 companies where analysts are raising estimates",
+    "1,130 companies where analysts are raising estimates",
     "2,490 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 9.7
+   "secs": 231.9
   },
   {
    "id": "ranker",
@@ -62,15 +62,15 @@
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 7.9
+   "secs": 14.0
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "787 avoided \u00b7 358 limited upside",
+   "stat": "788 avoided \u00b7 358 limited upside",
    "lines": [
-    "322 on hold until the chart turns up or earnings pass",
+    "321 on hold until the chart turns up or earnings pass",
     "12 ran up too fast (don't chase)",
     "2 report earnings inside the trade window"
    ],
