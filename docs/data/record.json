@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:42:27+00:00",
+ "generated_at": "2026-12-28T22:05:57+00:00",
  "started": "2026-10-16",
  "summary": {
   "n": 16,
@@ -36,23 +36,35 @@
   "time_exit": 0.4462
  },
  "high_summary": {
-  "n": 15,
-  "n_trades": 12,
+  "n": 17,
+  "n_trades": 13,
   "enough_data": false,
   "label": "not enough data",
-  "avg_ret_5": -0.00727,
-  "avg_ret_10": -0.01871,
-  "avg_ret_15": 0.00259,
-  "avg_excess_15": 0.02098,
-  "beat_spy_rate": 0.4667,
-  "win_rate": 0.4167,
-  "avg_trade_return": -0.02571,
-  "avg_r": -0.17475,
+  "avg_ret_5": -0.01894,
+  "avg_ret_10": -0.02112,
+  "avg_ret_15": -0.00591,
+  "avg_excess_15": 0.0077,
+  "beat_spy_rate": 0.4118,
+  "win_rate": 0.3846,
+  "avg_trade_return": -0.03271,
+  "avg_r": -0.23823,
   "target_first": 0.0,
-  "stop_first": 0.5833,
-  "time_exit": 0.4167
+  "stop_first": 0.6154,
+  "time_exit": 0.3846
  },
  "open": [
+  {
+   "ticker": "PAM",
+   "kind": "high",
+   "signal_date": "2026-12-28",
+   "entry_date": null,
+   "entry": null,
+   "conviction": 73.8,
+   "return_now": null,
+   "exit_reason": "open",
+   "trade_return": null,
+   "excess_15": null
+  },
   {
    "ticker": "BTO.TO",
    "kind": "top",
@@ -72,7 +84,7 @@
    "entry_date": "2026-12-23",
    "entry": 22.41,
    "conviction": 75.5,
-   "return_now": 0.02677,
+   "return_now": 0.02142,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -84,7 +96,7 @@
    "entry_date": "2026-12-22",
    "entry": 116.5,
    "conviction": 65.8,
-   "return_now": 0.04343,
+   "return_now": 0.0388,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +108,7 @@
    "entry_date": "2026-12-18",
    "entry": 67.76,
    "conviction": 60.2,
-   "return_now": 0.04855,
+   "return_now": 0.05726,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +120,7 @@
    "entry_date": "2026-12-11",
    "entry": 35.81,
    "conviction": 46.2,
-   "return_now": 0.06088,
+   "return_now": 0.04217,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,7 +132,7 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.04688,
+   "return_now": 0.00391,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,7 +144,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": 0.00707,
+   "return_now": -0.00088,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": -0.00456
@@ -144,7 +156,7 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.12077,
+   "return_now": 0.12615,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.15821
@@ -266,10 +278,10 @@
    "entry_date": "2026-12-07",
    "entry": 12.25,
    "conviction": 60.5,
-   "return_now": -0.09714,
+   "return_now": -0.09061,
    "exit_reason": "stop",
    "trade_return": -0.11673,
-   "excess_15": null
+   "excess_15": -0.11286
   },
   {
    "ticker": "SUPN",
@@ -278,7 +290,7 @@
    "entry_date": "2026-12-10",
    "entry": 30.48,
    "conviction": 68.0,
-   "return_now": 0.11516,
+   "return_now": 0.10236,
    "exit_reason": "stop",
    "trade_return": -0.06365,
    "excess_15": null
@@ -524,5 +536,5 @@
    "excess_15": -0.00406
   }
  ],
- "logged": 144
+ "logged": 145
 }
