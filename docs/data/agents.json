@@ -1,6 +1,6 @@
 {
- "started": "2026-12-28T21:50:11+00:00",
- "finished": "2026-12-28T22:05:57+00:00",
+ "started": "2026-12-29T04:20:02+00:00",
+ "finished": "2026-12-29T04:34:03+00:00",
  "as_of": "2026-12-28",
  "mode": "live",
  "agents": [
@@ -8,13 +8,13 @@
    "id": "scout",
    "name": "Scout",
    "job": "Reads SEC insider filings and builds the stock list",
-   "stat": "2,821 insider buys in 60 days",
+   "stat": "2,822 insider buys in 60 days",
    "lines": [
-    "1,000 companies with insider buying",
-    "2,496 stocks to scan (2,277 US, 219 Canada)"
+    "998 companies with insider buying",
+    "2,497 stocks to scan (2,278 US, 219 Canada)"
    ],
    "status": "done",
-   "secs": 0.3
+   "secs": 0.1
   },
   {
    "id": "feed",
@@ -22,53 +22,53 @@
    "job": "Downloads prices and company fundamentals",
    "stat": "2,492 price histories",
    "lines": [
-    "297 company profiles refreshed",
-    "2,830 company profiles on file"
+    "349 company profiles refreshed",
+    "2,835 company profiles on file"
    ],
    "status": "done",
-   "secs": 705.3
+   "secs": 612.8
   },
   {
    "id": "insider",
    "name": "Insider analyst",
    "job": "Separates real conviction buys from plans and noise",
-   "stat": "946 stocks with genuine insider buying",
+   "stat": "942 stocks with genuine insider buying",
    "lines": [
-    "331 buys thrown out (10b5-1 plans, company plans, odd prices)",
+    "340 buys thrown out (10b5-1 plans, company plans, odd prices)",
     "strongest: FLOC (insider score 100)"
    ],
    "status": "done",
-   "secs": 0.1
+   "secs": 0.4
   },
   {
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "340 estimate sets refreshed",
+   "stat": "337 estimate sets refreshed",
    "lines": [
     "1,130 companies where analysts are raising estimates",
-    "2,489 companies with analyst coverage"
+    "2,491 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 230.5
+   "secs": 207.8
   },
   {
    "id": "ranker",
    "name": "Ranker",
    "job": "Scores every stock on six pillars into one Conviction",
-   "stat": "1,816 stocks ranked",
+   "stat": "1,815 stocks ranked",
    "lines": [
     "#1 FLOC at conviction 76",
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 8.8
+   "secs": 18.8
   },
   {
    "id": "risk",
    "name": "Risk officer",
    "job": "Vetoes weak businesses, wild swings, estimate cuts and bad timing",
-   "stat": "784 avoided \u00b7 363 limited upside",
+   "stat": "783 avoided \u00b7 363 limited upside",
    "lines": [
     "311 on hold until the chart turns up or earnings pass",
     "3 ran up too fast (don't chase)",
@@ -94,7 +94,7 @@
    "id": "keeper",
    "name": "Record keeper",
    "job": "Logs every idea and grades it against its own plan",
-   "stat": "1 new ideas logged \u00b7 10 running",
+   "stat": "0 new ideas logged \u00b7 10 running",
    "lines": [
     "145 ideas tracked since 2026-10-16",
     "16 finished top ideas graded (fewer than 30: too early to judge)",
