@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T03:06:08+00:00",
+ "generated_at": "2026-12-30T19:02:00+00:00",
  "started": "2026-10-16",
  "summary": {
   "n": 16,
@@ -19,21 +19,21 @@
   "time_exit": 0.2667
  },
  "watch_summary": {
-  "n": 77,
-  "n_trades": 67,
+  "n": 79,
+  "n_trades": 69,
   "enough_data": true,
   "label": null,
-  "avg_ret_5": -0.01855,
-  "avg_ret_10": -0.03441,
-  "avg_ret_15": -0.02528,
-  "avg_excess_15": 0.00282,
-  "beat_spy_rate": 0.52,
-  "win_rate": 0.2239,
-  "avg_trade_return": -0.03241,
-  "avg_r": -0.37661,
+  "avg_ret_5": -0.01979,
+  "avg_ret_10": -0.034,
+  "avg_ret_15": -0.02487,
+  "avg_excess_15": 0.00218,
+  "beat_spy_rate": 0.5195,
+  "win_rate": 0.2319,
+  "avg_trade_return": -0.03192,
+  "avg_r": -0.37752,
   "target_first": 0.0,
-  "stop_first": 0.5522,
-  "time_exit": 0.4478
+  "stop_first": 0.5507,
+  "time_exit": 0.4493
  },
  "high_summary": {
   "n": 17,
@@ -57,10 +57,10 @@
    "ticker": "ENOV",
    "kind": "top",
    "signal_date": "2026-12-29",
-   "entry_date": null,
-   "entry": null,
+   "entry_date": "2026-12-30",
+   "entry": 27.98,
    "conviction": 71.6,
-   "return_now": null,
+   "return_now": -0.01305,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -69,10 +69,10 @@
    "ticker": "ANGX",
    "kind": "high",
    "signal_date": "2026-12-29",
-   "entry_date": null,
-   "entry": null,
+   "entry_date": "2026-12-30",
+   "entry": 5.42,
    "conviction": 59.8,
-   "return_now": null,
+   "return_now": -0.05351,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -84,7 +84,7 @@
    "entry_date": "2026-12-29",
    "entry": 70.9,
    "conviction": 73.8,
-   "return_now": 0.01255,
+   "return_now": 0.00041,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -96,7 +96,7 @@
    "entry_date": "2026-12-29",
    "entry": 6.97,
    "conviction": 73.3,
-   "return_now": -0.01291,
+   "return_now": -0.0208,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -108,7 +108,7 @@
    "entry_date": "2026-12-23",
    "entry": 22.41,
    "conviction": 75.5,
-   "return_now": 0.03659,
+   "return_now": -0.00067,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -120,7 +120,7 @@
    "entry_date": "2026-12-22",
    "entry": 116.5,
    "conviction": 65.8,
-   "return_now": 0.02798,
+   "return_now": 0.00515,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -132,7 +132,7 @@
    "entry_date": "2026-12-18",
    "entry": 67.76,
    "conviction": 60.2,
-   "return_now": 0.07807,
+   "return_now": 0.03948,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -144,7 +144,7 @@
    "entry_date": "2026-12-11",
    "entry": 35.81,
    "conviction": 46.2,
-   "return_now": 0.03407,
+   "return_now": 0.00977,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": null
@@ -156,10 +156,10 @@
    "entry_date": "2026-12-09",
    "entry": 17.92,
    "conviction": 60.2,
-   "return_now": 0.03571,
+   "return_now": 0.01004,
    "exit_reason": "open",
    "trade_return": null,
-   "excess_15": null
+   "excess_15": -0.00284
   },
   {
    "ticker": "MDGL",
@@ -168,7 +168,7 @@
    "entry_date": "2026-12-04",
    "entry": 452.89,
    "conviction": 60.3,
-   "return_now": -0.01815,
+   "return_now": -0.0388,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": -0.00456
@@ -180,7 +180,7 @@
    "entry_date": "2026-11-30",
    "entry": 13.0,
    "conviction": 69.8,
-   "return_now": 0.12846,
+   "return_now": 0.12231,
    "exit_reason": "open",
    "trade_return": null,
    "excess_15": 0.15821
@@ -314,7 +314,7 @@
    "entry_date": "2026-12-10",
    "entry": 30.48,
    "conviction": 68.0,
-   "return_now": 0.1122,
+   "return_now": 0.09104,
    "exit_reason": "stop",
    "trade_return": -0.06365,
    "excess_15": null
