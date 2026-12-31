@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-31",
 "stocks": [
 {
 "ticker": "A",
@@ -888,13 +888,6 @@
 "name": "ArcBest Corp.",
 "sector": "Industrials",
 "index": "S&P 600",
-"country": "US"
-},
-{
-"ticker": "ARE",
-"name": "Alexandria Real Estate Equities",
-"sector": "Real Estate",
-"index": "S&P 500",
 "country": "US"
 },
 {
@@ -5672,6 +5665,13 @@
 "country": "US"
 },
 {
+"ticker": "INGM",
+"name": "Ingram Micro Holding Corp.",
+"sector": "Information Technology",
+"index": "S&P 600",
+"country": "US"
+},
+{
 "ticker": "INGR",
 "name": "Ingredion",
 "sector": "Consumer Staples",
@@ -6018,13 +6018,6 @@
 "ticker": "KBH",
 "name": "KB Home",
 "sector": "Consumer Discretionary",
-"index": "S&P 400",
-"country": "US"
-},
-{
-"ticker": "KBR",
-"name": "KBR, Inc.",
-"sector": "Industrials",
 "index": "S&P 400",
 "country": "US"
 },
@@ -6526,6 +6519,13 @@
 "country": "US"
 },
 {
+"ticker": "LNG",
+"name": "Cheniere Energy",
+"sector": "Energy",
+"index": "S&P 500",
+"country": "US"
+},
+{
 "ticker": "LNN",
 "name": "Lindsay Corporation",
 "sector": "Materials",
@@ -6646,9 +6646,9 @@
 },
 {
 "ticker": "LTH",
-"name": "Life Time Group Holdings, Inc.",
+"name": "Life Time, Inc.",
 "sector": "Consumer Discretionary",
-"index": "S&P 600",
+"index": "S&P 400",
 "country": "US"
 },
 {
@@ -7139,13 +7139,6 @@
 "name": "Morningstar, Inc.",
 "sector": "Financials",
 "index": "S&P 400",
-"country": "US"
-},
-{
-"ticker": "MOS",
-"name": "Mosaic Company (The)",
-"sector": "Materials",
-"index": "S&P 500",
 "country": "US"
 },
 {
@@ -8318,13 +8311,6 @@
 "country": "US"
 },
 {
-"ticker": "PCRX",
-"name": "Pacira BioSciences, Inc.",
-"sector": "Health Care",
-"index": "S&P 600",
-"country": "US"
-},
-{
 "ticker": "PCTY",
 "name": "Paylocity",
 "sector": "Industrials",
@@ -9280,7 +9266,7 @@
 "ticker": "ROIV",
 "name": "Roivant Sciences",
 "sector": "Health Care",
-"index": "S&P 400",
+"index": "S&P 500",
 "country": "US"
 },
 {
@@ -10075,6 +10061,13 @@
 "country": "US"
 },
 {
+"ticker": "SSNC",
+"name": "SS&C Technologies",
+"sector": "Industrials",
+"index": "S&P 400",
+"country": "US"
+},
+{
 "ticker": "SSRM.TO",
 "name": "SSR Mining Inc.",
 "sector": "Materials",
@@ -10447,9 +10440,9 @@
 },
 {
 "ticker": "TGTX",
-"name": "TG Therapeutics, Inc.",
+"name": "TG Therapeutics",
 "sector": "Health Care",
-"index": "S&P 600",
+"index": "S&P 400",
 "country": "US"
 },
 {
@@ -11647,13 +11640,6 @@
 "name": "Cactus, Inc.",
 "sector": "Energy",
 "index": "S&P 600",
-"country": "US"
-},
-{
-"ticker": "WHR",
-"name": "Whirlpool Corporation",
-"sector": "Consumer Discretionary",
-"index": "S&P 400",
 "country": "US"
 },
 {
