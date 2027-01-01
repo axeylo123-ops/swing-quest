@@ -1,6 +1,6 @@
 {
- "started": "2027-01-01T03:01:24+00:00",
- "finished": "2027-01-01T03:15:25+00:00",
+ "started": "2027-01-01T19:15:03+00:00",
+ "finished": "2027-01-01T19:25:20+00:00",
  "as_of": "2026-12-31",
  "mode": "live",
  "agents": [
@@ -14,7 +14,7 @@
     "2,513 stocks to scan (2,294 US, 219 Canada)"
    ],
    "status": "done",
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "id": "feed",
@@ -22,11 +22,11 @@
    "job": "Downloads prices and company fundamentals",
    "stat": "2,508 price histories",
    "lines": [
-    "350 company profiles refreshed",
+    "343 company profiles refreshed",
     "2,854 company profiles on file"
    ],
    "status": "done",
-   "secs": 606.5
+   "secs": 564.9
   },
   {
    "id": "insider",
@@ -38,19 +38,19 @@
     "strongest: FLOC (insider score 100)"
    ],
    "status": "done",
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "id": "analyst",
    "name": "Analyst desk",
    "job": "Tracks analyst targets, estimate changes and earnings beats",
-   "stat": "350 estimate sets refreshed",
+   "stat": "66 estimate sets refreshed",
    "lines": [
-    "1,140 companies where analysts are raising estimates",
+    "1,141 companies where analysts are raising estimates",
     "2,506 companies with analyst coverage"
    ],
    "status": "done",
-   "secs": 215.9
+   "secs": 38.6
   },
   {
    "id": "ranker",
@@ -62,7 +62,7 @@
     "weights: upside 25 \u00b7 analysts 15 \u00b7 insiders 15 \u00b7 quality 15 \u00b7 momentum 15 \u00b7 value 10"
    ],
    "status": "done",
-   "secs": 18.0
+   "secs": 12.2
   },
   {
    "id": "risk",
